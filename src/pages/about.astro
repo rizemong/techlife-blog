@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<BaseLayout title="블로그 소개" description={`${SITE_TITLE} 소개 및 편집 기준 안내`}>
+  <article class="page-sheet prose">
+    <h1 style="margin-top: 0;">{SITE_TITLE} 소개</h1>
+    <p>
+      <strong>{SITE_TITLE}</strong>는 통신 요금제(알뜰폰·인터넷·TV 결합)부터 생활·주방·계절 가전까지
+      소비자가 꼭 알아야 할 스펙과 유지 비용을 객관적으로 비교·정리하는 정보 매거진입니다.
+    </p>
+    <h2>콘텐츠 작성 원칙</h2>
+    <ul>
+      <li>복잡한 통신 약정·할인 조건과 가전 스펙을 한눈에 보는 비교표로 정리합니다.</li>
+      <li>과장된 광고 대신 실제 유지비, 에너지 효율, 사후 관리(AS) 기준을 다룹니다.</li>
+      <li>자주 묻는 질문(FAQ)을 통해 구매·가입 전 핵심 궁금증을 빠르게 해결합니다.</li>
+    </ul>
+  </article>
+</BaseLayout>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://techlife-blog.jca2337.workers.dev/sitemap-index.xml
