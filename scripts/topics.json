@@ -12,7 +12,9 @@
   {
     "topic": "1인 가구·신혼부부용 인덕션 vs 하이라이트 전기요금·장단점 비교",
     "category": "주방 · 계절 가전",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "induction-vs-highlight.md",
+    "generatedAt": "2026-12-15"
   },
   {
     "topic": "가정용 무선 공유기 와이파이6 vs 와이파이7 속도·커버리지 선택 기준",
