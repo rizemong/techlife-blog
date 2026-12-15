@@ -2,7 +2,7 @@
 title: "인터넷 · TV 결합 상품 선택 가이드: SKT vs KT vs LG U+ 사은품·월 요금 비교"
 description: "통신 3사 인터넷 및 IPTV 결합 요금제, 약정 조건, 가족 결합 할인 구조를 한눈에 비교하고 손해 보지 않는 가입 기준을 정리했습니다."
 pubDate: 2026-12-15
-createdAt: "2026-12-15T09:58:04.694Z"
+createdAt: "2026-12-15T09:59:27.018Z"
 category: "인터넷 · TV"
 tags: ["인터넷결합", "SKT", "KT", "LGU+", "통신비절약"]
 draft: false
