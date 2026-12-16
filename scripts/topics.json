@@ -87,7 +87,9 @@
   {
     "topic": "창문형 에어컨 vs 이동식 에어컨 전기요금 및 소음 비교",
     "category": "주방 · 계절 가전",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "window-vs-portable.md",
+    "generatedAt": "2026-12-16"
   },
   {
     "topic": "U+홈도어락 및 AI CCTV 캡스 홈 보안 상품 요금 비교",
