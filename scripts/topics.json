@@ -21,7 +21,9 @@
   {
     "topic": "가정용 무선 공유기 와이파이6 vs 와이파이7 속도·커버리지 선택 기준",
     "category": "스마트홈 · IT",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "wifi6-vs-wifi7.md",
+    "generatedAt": "2026-12-16"
   },
   {
     "topic": "식기세척기 6인용 vs 12인용 설치 조건 및 전기·수도세 비교",
