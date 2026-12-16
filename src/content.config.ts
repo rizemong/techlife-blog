@@ -9,8 +9,9 @@ const blog = defineCollection({
     pubDate: z.coerce.date(),
     createdAt: z.coerce.date().optional(),
     updatedDate: z.coerce.date().optional(),
-    category: z.string().default('AI 툴'),
+    category: z.string().default('통신 · 요금제'),
     tags: z.array(z.string()).default([]),
+    coverNodes: z.array(z.string()).optional(),
     draft: z.boolean().default(false),
     faq: z
       .array(
