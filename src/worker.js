@@ -131,7 +131,7 @@ async function ghFetch(path, env, options = {}) {
     headers: {
       Authorization: `Bearer ${env.GITHUB_TOKEN}`,
       Accept: 'application/vnd.github+json',
-      'User-Agent': 'ToolNote-Admin-Worker',
+      'User-Agent': 'TechLife-Admin-Worker',
       ...(options.headers || {}),
     },
   });
@@ -578,7 +578,7 @@ async function suggestTopicsWithGemini(env) {
     ghGetFile('scripts/categories.json', env),
   ]);
   const topics = tFile ? JSON.parse(tFile.content) : [];
-  const categories = cFile ? JSON.parse(cFile.content) : ['통신 · 요금제', '생산성', '업무 자동화', '클라우드 · 호스팅', '보안 · 네트워크'];
+  const categories = cFile ? JSON.parse(cFile.content) : ['통신 · 요금제', '인터넷 · TV', '생활 가전', '주방 · 계절 가전', '스마트홈 · IoT'];
   const existingText = topics.map((t) => `- ${t.topic}`).join('\n');
 
   const model = env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
@@ -783,7 +783,7 @@ const ADMIN_HTML = `<!doctype html>
 </head>
 <body>
   <header>
-    <div class="brand">TOOLNOTE. <span>관리자 센터</span></div>
+    <div class="brand">TECHLIFE. <span>관리자 센터</span></div>
     <div style="display:flex;gap:0.65rem;">
       <button type="button" class="btn btn-accent" id="quick-ai-btn">AI 글 생성</button>
       <a href="/" target="_blank" class="btn">블로그 보기 ↗</a>
@@ -946,7 +946,7 @@ const ADMIN_HTML = `<!doctype html>
         <div class="card">
           <p style="margin-top:0;color:var(--muted);font-size:0.9rem;">등록된 카테고리가 글 수정 및 AI 자동 작성 드롭다운 목록에 나타납니다.</p>
           <div style="display:flex;gap:0.5rem;margin-bottom:1.25rem;max-width:440px;">
-            <input type="text" id="new-cat-name" placeholder="새 카테고리 이름 (예: 디자인 툴)" />
+            <input type="text" id="new-cat-name" placeholder="새 카테고리 이름 (예: 모바일 · 태블릿)" />
             <button type="button" class="btn btn-primary" id="add-cat-btn" style="white-space:nowrap;">추가</button>
           </div>
           <table class="table-list">
@@ -1998,7 +1998,7 @@ export default {
           if (!/^https?:\/\//i.test(targetUrl)) return jsonResponse({ error: '올바른 URL이 아닙니다.' }, 400);
 
           const pageRes = await fetch(targetUrl, {
-            headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ToolNoteBot/1.0)' },
+            headers: { 'User-Agent': 'Mozilla/5.0 (compatible; TechLifeBot/1.0)' },
           });
           if (!pageRes.ok) throw new Error(`공식 페이지를 열 수 없습니다 (${pageRes.status}). 직접 캡처해 주세요.`);
           const html = await pageRes.text();
@@ -2012,7 +2012,7 @@ export default {
 
           const imgUrl = new URL(ogMatch[1].replace(/&amp;/g, '&'), targetUrl).toString();
           const imgRes = await fetch(imgUrl, {
-            headers: { 'User-Agent': 'Mozilla/5.0 (compatible; ToolNoteBot/1.0)' },
+            headers: { 'User-Agent': 'Mozilla/5.0 (compatible; TechLifeBot/1.0)' },
           });
           if (!imgRes.ok) throw new Error('대표 이미지 다운로드가 차단되었습니다. 직접 캡처해 주세요.');
 
@@ -2058,7 +2058,7 @@ export default {
           const trigger = config.enabled
             ? `on:\n  schedule:\n    # kst-config: ${JSON.stringify(config)}\n    - cron: '${cron}'\n  workflow_dispatch:`
             : `on:\n  # kst-config: ${JSON.stringify(config)}\n  workflow_dispatch:`;
-          const yml = `name: Auto Generate Blog Post\n\n${trigger}\n\npermissions:\n  contents: write\n\njobs:\n  generate-post:\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout repository\n        uses: actions/checkout@v4\n      - name: Setup Node.js\n        uses: actions/setup-node@v4\n        with:\n          node-version: '22'\n      - name: Random natural delay (1-45 min on schedule)\n        if: github.event_name == 'schedule'\n        run: sleep \$(( (RANDOM % 45 + 1) * 60 ))\n      - name: Generate new article with Gemini\n        env:\n          GEMINI_API_KEY: \${{ secrets.GEMINI_API_KEY }}\n          GEMINI_MODEL: gemini-3.5-flash\n        run: node scripts/generate-post.mjs\n      - name: Commit and push generated post\n        run: |\n          git config user.name "ToolNote Bot"\n          git config user.email "bot@users.noreply.github.com"\n          git add src/content/blog scripts/topics.json\n          git diff --cached --quiet || (git commit -m "Auto: generate new blog post" && git push)\n`;
+          const yml = `name: Auto Generate Blog Post\n\n${trigger}\n\npermissions:\n  contents: write\n\njobs:\n  generate-post:\n    runs-on: ubuntu-latest\n    steps:\n      - name: Checkout repository\n        uses: actions/checkout@v4\n      - name: Setup Node.js\n        uses: actions/setup-node@v4\n        with:\n          node-version: '22'\n      - name: Random natural delay (1-45 min on schedule)\n        if: github.event_name == 'schedule'\n        run: sleep \$(( (RANDOM % 45 + 1) * 60 ))\n      - name: Generate new article with Gemini\n        env:\n          GEMINI_API_KEY: \${{ secrets.GEMINI_API_KEY }}\n          GEMINI_MODEL: gemini-3.5-flash\n        run: node scripts/generate-post.mjs\n      - name: Commit and push generated post\n        run: |\n          git config user.name "TechLife Bot"\n          git config user.email "bot@users.noreply.github.com"\n          git add src/content/blog scripts/topics.json\n          git diff --cached --quiet || (git commit -m "Auto: generate new blog post" && git push)\n`;
           await ghPutFile('.github/workflows/auto-post.yml', yml, 'Update auto-post schedule', env);
           return jsonResponse(config);
         }
@@ -2068,7 +2068,7 @@ export default {
             headers: {
               Authorization: `Bearer ${env.GITHUB_TOKEN}`,
               Accept: 'application/vnd.github+json',
-              'User-Agent': 'ToolNote-Admin-Worker',
+              'User-Agent': 'TechLife-Admin-Worker',
             },
           });
           if (!res.ok) throw new Error(`실행 기록 조회 실패 (${res.status})`);
@@ -2092,7 +2092,7 @@ export default {
               headers: {
                 Authorization: `Bearer ${env.GITHUB_TOKEN}`,
                 Accept: 'application/vnd.github+json',
-                'User-Agent': 'ToolNote-Admin-Worker',
+                'User-Agent': 'TechLife-Admin-Worker',
                 'Content-Type': 'application/json',
               },
               body: JSON.stringify({ ref: REPO_BRANCH }),
