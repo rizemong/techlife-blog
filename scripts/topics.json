@@ -68,7 +68,9 @@
   {
     "topic": "알뜰폰 요금제 번호이동 셀프개통 방법 및 주의사항",
     "category": "통신 · 요금제",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "mvno-self-activation.md",
+    "generatedAt": "2026-12-16"
   },
   {
     "topic": "스마트홈 IoT 플러그·AI 스피커 활용 전기요금 절약 세팅법",
