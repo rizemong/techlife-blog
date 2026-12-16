@@ -40,5 +40,30 @@
     "status": "done",
     "generatedFile": "wifi-500m-vs.md",
     "generatedAt": "2026-12-15"
+  },
+  {
+    "topic": "국내 통신 3사 로밍 vs 해외 유심 vs e심(eSIM) 비용 및 품질 비교",
+    "category": "통신 · 요금제",
+    "status": "pending"
+  },
+  {
+    "topic": "오피스텔 인터넷 단독 설치 및 제휴카드 할인 혜택 총정리",
+    "category": "인터넷 · TV",
+    "status": "pending"
+  },
+  {
+    "topic": "음성인식 AI 로봇청소기 흡입력 및 물걸레 세척력 비교 가이드",
+    "category": "생활 가전",
+    "status": "pending"
+  },
+  {
+    "topic": "창문형 에어컨 vs 이동식 에어컨 전기세 및 소음 비교",
+    "category": "주방 · 계절 가전",
+    "status": "pending"
+  },
+  {
+    "topic": "스마트폰 자급제 구매 후 알뜰폰 요금제 결합 활용법",
+    "category": "스마트홈 · IT",
+    "status": "pending"
   }
 ]
