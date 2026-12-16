@@ -2,7 +2,7 @@
 title: "2026 로봇청소기 올인원 프리미엄 비교 및 국산·외산 A/S 사후관리 심층 분석"
 description: "2026년 최신 올인원 로봇청소기 주요 모델(삼성, 로보락, LG, 샤오미, 모바)의 흡입력·스팀 살균·장애물 회피 스펙 및 국내 A/S 사후관리 장단점을 심층 비교합니다."
 pubDate: 2026-12-16
-createdAt: "2026-12-16T08:19:08.576Z"
+createdAt: "2026-12-16T08:24:00.905Z"
 category: "생활 가전"
 tags: ["로봇청소기", "올인원로봇청소기", "삼성비스포크AI스팀", "로보락S10MaxV", "로봇청소기AS"]
 draft: false
@@ -16,10 +16,6 @@ faq:
   - question: "문턱이 높은 구옥 아파트나 매트가 깔린 집에서는 어떤 모델이 적합한가요?"
     answer: "45mm 수준의 높낮이와 장애물 극복 특화 모듈을 탑재한 삼성 비스포크 AI 스팀 울트라나 모바 V50 울트라, 드리미 X60 Ultra 제품군이 유리합니다. 라이다(LDS) 및 3D 센서가 높은 문턱을 단순 장애물로 오인하지 않고 오르내릴 수 있는지 매핑 스펙을 반드시 확인해야 합니다."
 sources:
-  - title: "로봇청소기 브랜드 비교 2026｜삼성·LG·로보락·샤오미·모바 V50 가격·기능·A/S 추천 - 노랗IT월드 (yellowit.co.kr)"
-    url: "https://yellowit.co.kr/it-review/로봇청소기-브랜드-비교-후기-삼성-비스포크-ai-로보"
-  - title: "2026 로봇청소기 추천 TOP 5 — 매핑·흡입력·물걸레 완벽 비교 가이드 - Smart Life Pick (thesmartlifepick.com)"
-    url: "https://thesmartlifepick.com/robot-vacuum-recommendation-top5-2026-guide"
   - title: "로봇청소기 추천 2026 — 로보락 S10·삼성 비스포크 AI 스팀·드리미 X60 비교 | 노이즈컷 (cashnamu.com)"
     url: "https://cashnamu.com/noisecut/guides/robot-vacuums"
   - title: "로봇청소기 추천 순위 2026 — 물걸레 올인원·가성비 | 언니살림 (unnisallim.pages.dev)"
