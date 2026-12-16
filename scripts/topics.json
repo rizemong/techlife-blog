@@ -47,5 +47,30 @@
     "status": "done",
     "generatedFile": "self-pay-mvno.md",
     "generatedAt": "2026-12-16"
+  },
+  {
+    "topic": "로봇청소기 올인원 제품 비교 및 국내 A/S 사후관리 장단점",
+    "category": "생활 가전",
+    "status": "pending"
+  },
+  {
+    "topic": "음식물처리기 분쇄기 vs 생분해(미생물) 방식 전기세 및 냄새 비교",
+    "category": "주방 · 계절 가전",
+    "status": "pending"
+  },
+  {
+    "topic": "인터넷 가입 현금 지급 사은품 최대 혜택 조건 및 3년 약정 만기 재약정 팁",
+    "category": "인터넷 · TV",
+    "status": "pending"
+  },
+  {
+    "topic": "알뜰폰 요금제 번호이동 셀프개통 방법 및 주의사항",
+    "category": "통신 · 요금제",
+    "status": "pending"
+  },
+  {
+    "topic": "스마트홈 IoT 플러그·AI 스피커 활용 전기요금 절약 세팅법",
+    "category": "스마트홈 · IT",
+    "status": "pending"
   }
 ]
