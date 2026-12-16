@@ -575,6 +575,47 @@ async function searchWithTavily(topic, tavilyKey) {
         sources.push({ title: host ? `${shortTitle} (${host})` : shortTitle, url });
         if (sources.length >= 4) break;
       }
+      const officialDomains = [
+        'korea.kr', 'consumer.go.kr', 'kca.go.kr', 'msit.go.kr', 'kcc.go.kr', 'energy.or.kr',
+        'samsung.com', 'lge.co.kr', 'lg.com', 'dyson.co.kr', 'cuckoo.co.kr', 'coway.com',
+        'winix.com', 'roborock.com', 'mi.com', 'apple.com', 'sony.co.kr',
+        'kt.com', 'product.kt.com', 'tworld.co.kr', 'sktelecom.com', 'bworld.co.kr',
+        'skbroadband.com', 'lguplus.com', 'ktmmobile.com', 'uplusumobile.com',
+        'sk7mobile.com', 'hellomobile.co.kr', 'liivm.com', 'moyoplan.com',
+        'kakaocorp.com', 'navercorp.com',
+      ];
+      if (sources.length < 2) {
+        try {
+          const offRes = await fetch('https://api.tavily.com/search', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              api_key: tavilyKey,
+              query: baseQuery,
+              search_depth: 'basic',
+              max_results: 5,
+              include_domains: officialDomains,
+            }),
+          });
+          if (offRes.ok) {
+            const offData = await offRes.json();
+            for (const r of offData.results || []) {
+              const url = String(r.url || '').trim();
+              if (!/^https?:\/\//i.test(url) || seen.has(url) || !isOfficialSourceUrl(url)) continue;
+              seen.add(url);
+              let host = '';
+              try { host = new URL(url).hostname.replace(/^www\./, ''); } catch {}
+              const rawTitle = String(r.title || host || url).trim();
+              const shortTitle = rawTitle.length > 60 ? rawTitle.slice(0, 60) + '…' : rawTitle;
+              sources.push({ title: host ? `${shortTitle} (${host})` : shortTitle, url });
+              const c = String(r.content || '').replace(/\s+/g, ' ').trim().slice(0, 350);
+              if (c) noteParts.push(`[공식 사이트 자료] ${rawTitle} (${url})\n   내용: ${c}`);
+              if (sources.length >= 4) break;
+            }
+          }
+        } catch {}
+      }
+
       return { notes: noteParts.join('\n\n'), sources };
     } catch {}
   }
