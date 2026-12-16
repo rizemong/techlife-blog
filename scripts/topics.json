@@ -64,6 +64,8 @@
   {
     "topic": "스마트폰 자급제 구매 후 알뜰폰 요금제 결합 활용법",
     "category": "스마트홈 · IT",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "self-pay-mvno.md",
+    "generatedAt": "2026-12-16"
   }
 ]
