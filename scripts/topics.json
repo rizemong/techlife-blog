@@ -51,7 +51,9 @@
   {
     "topic": "로봇청소기 올인원 제품 비교 및 국내 A/S 사후관리 장단점",
     "category": "생활 가전",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "robot-vacuum-comparison.md",
+    "generatedAt": "2026-12-16"
   },
   {
     "topic": "음식물처리기 분쇄기 vs 생분해(미생물) 방식 전기세 및 냄새 비교",
