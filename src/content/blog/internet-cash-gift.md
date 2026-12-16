@@ -2,7 +2,7 @@
 title: "인터넷 가입 현금 지급 사은품 최대 혜택 조건 및 3년 약정 만기 재약정 팁"
 description: "2026년 기준 인터넷 가입 현금 사은품의 경품고시제 한도와 KT, SK브로드밴드, LG유플러스 통신 3사별 최대 지급액 비교, 그리고 3년 약정 만기 시 재약정과 신규 가입 중 유리한 선택을 위한 실무 가이드."
 pubDate: 2026-12-16
-createdAt: "2026-12-16T05:29:09.875Z"
+createdAt: "2026-12-16T06:56:11.535Z"
 category: "인터넷 · TV"
 tags: ["인터넷가입", "현금사은품", "경품고시제", "재약정", "인터넷비교"]
 draft: false
@@ -21,7 +21,7 @@ sources:
   - title: "SK브로드밴드 공식 B world 인터넷 안내 (bworld.co.kr)"
     url: "https://www.bworld.co.kr"
   - title: "LG유플러스 공식 인터넷 상품 안내 (lguplus.com)"
-    url: "https://www.lguplus.com/internet"
+    url: "https://www.lguplus.com/internet-iptv"
 ---
 
 인터넷 가입과 3년 약정 만기를 앞두고 있다면 무조건 광고성 문구에 현혹되기보다 경품고시제에 따른 정확한 법적 한도와 통신사별 실지급액을 파악하는 것이 우선입니다.
