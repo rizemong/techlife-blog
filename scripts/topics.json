@@ -7,11 +7,6 @@
     "generatedAt": "2026-12-15"
   },
   {
-    "topic": "로봇청소기 3대장(로보락·드리미·에코백스) 흡입력·물걸레·AS 비교",
-    "category": "생활 가전",
-    "status": "pending"
-  },
-  {
     "topic": "1인 가구·신혼부부용 인덕션 vs 하이라이트 전기요금·장단점 비교",
     "category": "주방 · 계절 가전",
     "status": "done",
@@ -45,20 +40,5 @@
     "status": "done",
     "generatedFile": "wifi-500m-vs.md",
     "generatedAt": "2026-12-15"
-  },
-  {
-    "topic": "삼성 비스포크 vs LG 오브제컬렉션 의류관리기 전기세 및 기능 비교",
-    "category": "생활 가전",
-    "status": "pending"
-  },
-  {
-    "topic": "창문형 에코 파세코 vs 위니아 이동식 에코 냉방 효율 및 소음 비교",
-    "category": "주방 · 계절 가전",
-    "status": "pending"
-  },
-  {
-    "topic": "스마트 도어락·AI IP 카메라 홈CCTV 설치 및 통신사 연동 가이드",
-    "category": "스마트홈 · IT",
-    "status": "pending"
   }
 ]
