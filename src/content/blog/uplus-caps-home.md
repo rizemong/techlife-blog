@@ -2,7 +2,7 @@
 title: "U+ 홈도어락·AI CCTV와 캡스홈 보안 요금 심층 비교: 월정료·출동형·스펙 분석"
 description: "LG유플러스 우리집지킴이 도어캠·Home Cam Lite·지능형CCTV와 SK쉴더스 캡스홈 도어가드의 3년 약정 월정료, 결합 할인, AI 보안 기능 및 출동 서비스까지 전문가 시선으로 완벽 비교합니다."
 pubDate: 2026-12-17
-createdAt: "2026-12-17T08:19:19.178Z"
+createdAt: "2026-12-17T08:19:29.342Z"
 category: "스마트홈 · IT"
 tags: ["홈보안", "CCTV", "LG유플러스", "캡스홈", "스마트홈", "ADT캡스"]
 draft: false
