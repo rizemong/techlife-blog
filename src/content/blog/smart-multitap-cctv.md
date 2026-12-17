@@ -2,7 +2,7 @@
 title: "IoT 스마트 멀티탭과 홈CCTV 연동으로 대기전력 차단 및 집안 보안 완벽 관리법"
 description: "외출 시 낭비되는 대기전력을 자동으로 차단하고 홈CCTV와 연동하여 주거 보안 및 가전 안전 관리를 동시에 실현하는 전문가 심층 스마트홈 구축 가이드입니다."
 pubDate: 2026-12-17
-createdAt: "2026-12-17T04:28:05.207Z"
+createdAt: "2026-12-17T04:30:01.718Z"
 category: "스마트홈 · IT"
 tags: ["스마트홈", "스마트멀티탭", "홈CCTV", "대기전력차단", "IoT가전", "에너지절약"]
 coverNodes: ["스마트 멀티탭", "홈CCTV"]
@@ -46,10 +46,12 @@ faq:
   - question: "Wi-Fi 네트워크가 끊어지면 자동 차단 기능이나 타이머가 작동하지 않나요?"
     answer: "기기에 로컬 타이머 칩셋이 내장된 스마트 멀티탭의 경우 네트워크 연결이 일시적으로 끊겨도 기기에 저장된 자체 타이머 및 대기전력/과부하 자동 차단 메커니즘은 유지됩니다. 하지만 실시간 앱 원격 제어 및 CCTV 모션 감지 연동 알림 기능은 Wi-Fi 재연결 시까지 제한되므로 2.4GHz 무선 공유기의 신호 안정성이 중요합니다."
 sources:
-  - title: "🔌 스마트 멀티탭으로 오래된 가전 자동 ON/OFF 설정하기 (info-night.com)"
-    url: "https://info-night.com/9"
-  - title: "LGU+, 4개 가전 동시 제어 ‘IoT멀티탭’ 출시 (ekn.kr)"
-    url: "https://www.ekn.kr/web/view.php?key=269656"
+  - title: "한국전기안전공사(KESCO)"
+    url: "https://www.kesco.or.kr"
+  - title: "삼성 스마트싱스(SmartThings)"
+    url: "https://www.samsung.com/sec/apps/smartthings"
+  - title: "티피링크 Tapo 스마트홈(한국 공식)"
+    url: "https://www.tp-link.com/kr"
 ---
 
 장기간 집을 비우거나 매일 출퇴근할 때, 플러그에 꽂힌 채 누설되는 대기전력과 닫힌 문 안의 주거 보안은 1인 가구부터 다가구까지 누구나 고민하는 핵심 생활 과제입니다. 스마트홈 구축의 가장 기초적이면서도 직관적인 솔루션은 **IoT 기반 스마트 멀티탭**과 **홈CCTV**를 결합하여 제어 체계를 일원화하는 것입니다.
