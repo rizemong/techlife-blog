@@ -111,5 +111,30 @@
     "status": "done",
     "generatedFile": "officetel-internet-relocation.md",
     "generatedAt": "2026-12-16"
+  },
+  {
+    "topic": "5G 중간요금제 실효성 분석 및 데이터 사용량별 맞춤 요금제 선택 가이드",
+    "category": "통신 · 요금제",
+    "status": "pending"
+  },
+  {
+    "topic": "반려동물 가구를 위한 공기청정기 펫모드 효과 및 털 날림 방지 필터 관리법",
+    "category": "생활 가전",
+    "status": "pending"
+  },
+  {
+    "topic": "IoT 기반 스마트 멀티탭과 홈CCTV로 외출 중 대기전력 차단 및 보안 관리법",
+    "category": "스마트홈 · IT",
+    "status": "pending"
+  },
+  {
+    "topic": "구독형 정수기 렌탈 vs 자가 관리 직수형 정수기 유지비용 및 케어 서비스 비교",
+    "category": "주방 · 계절 가전",
+    "status": "pending"
+  },
+  {
+    "topic": "인터넷 대칭형 vs 비대칭형 광랜 차이점 확인 방법 및 온라인 게임 핑 테스트",
+    "category": "인터넷 · TV",
+    "status": "pending"
   }
 ]
