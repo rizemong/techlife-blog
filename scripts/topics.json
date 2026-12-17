@@ -125,7 +125,9 @@
   {
     "topic": "IoT 기반 스마트 멀티탭과 홈CCTV로 외출 중 대기전력 차단 및 보안 관리법",
     "category": "스마트홈 · IT",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "smart-multitap-cctv.md",
+    "generatedAt": "2026-12-17"
   },
   {
     "topic": "구독형 정수기 렌탈 vs 자가 관리 직수형 정수기 유지비용 및 케어 서비스 비교",
