@@ -82,7 +82,9 @@
   {
     "topic": "해외 직구 TV 펠리컨 AS 및 국내 설치 조건 비교",
     "category": "생활 가전",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "overseas-tv-direct.md",
+    "generatedAt": "2026-12-17"
   },
   {
     "topic": "창문형 에어컨 vs 이동식 에어컨 전기요금 및 소음 비교",
