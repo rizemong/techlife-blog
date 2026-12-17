@@ -5,3 +5,5 @@ export const SITE_AUTHOR = '테크라이프 에디터';
 export const SITE_LOCALE = 'ko_KR';
 export const ADSENSE_CLIENT_ID = import.meta.env.PUBLIC_ADSENSE_ID || '';
 export const ADSENSE_ENABLED = false && Boolean(ADSENSE_CLIENT_ID);
+export const GOOGLE_SITE_VERIFICATION = '';
+export const NAVER_SITE_VERIFICATION = '';
