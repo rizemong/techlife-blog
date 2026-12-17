@@ -1,10 +1,11 @@
 ---
 title: "해외 직구 TV AS 서비스 및 국내 설치 조건 완전 비교 가이드"
-description: "삼성·LG 해외 직구 TV의 무상 AS 보증 기간부터 국내 배송 및 벽걸이·스탠드 설치 조건, 케이블 방송 방송 방식 차이까지 직구 TV 구매 전 반드시 확인해야 할 실전 체크리스트를 정리합니다."
+description: "삼성·LG 해외 직구 TV의 무상 AS 보증 기간부터 국내 배송 및 벽걸이·스탠드 설치 조건, 케이블 방송 방식 차이까지 직구 TV 구매 전 반드시 확인해야 할 실전 체크리스트를 정리합니다."
 pubDate: 2026-12-17
-createdAt: "2026-12-17T01:58:21.083Z"
+createdAt: "2026-12-17T02:08:50.658Z"
 category: "생활 가전"
 tags: ["해외직구TV", "TV직구AS", "LGTV직구", "삼성TV직구", "가전제품AS"]
+coverNodes: ["LG 직구 TV", "삼성 직구 TV"]
 draft: false
 faq:
   - question: "해외에서 구매한 LG TV는 국내에서 무상 AS를 받을 수 있나요?"
@@ -16,12 +17,14 @@ faq:
   - question: "해외 직구 TV 배송 후 벽걸이 설치는 어떻게 진행하나요?"
     answer: "직구 배송 전문업체나 국내 사설 TV 설치 전문 업체를 통해 콘크리트 또는 가벽 타공 후 전용 브라켓으로 설치할 수 있습니다. 구매 전 벽면 재질과 TV 베사(VESA) 규격을 미리 확인해야 합니다."
 sources:
-  - title: "펀조이해외직구 공식 쇼핑몰 (funjoy.co.kr)"
-    url: "https://funjoy.co.kr"
-  - title: "House of Finn Juhl THE PELICAN TABLE (trdst.com)"
-    url: "https://trdst.com/products/house-of-finn-juhl-the-pelican-table"
-  - title: "아이패드랑 버즈 프로연결하는 법 (tiktok.com)"
-    url: "https://www.tiktok.com/discover/%EC%95%84%EC%9D%B4%ED%8C%A8%EB%93%9C%EB%9E%91-%EB%B2%84%EC%A6%88-%ED%94%84%EB%A1%9C%EC%97%B0%EA%B2%B0%ED%95%98%EB%8A%94-%EB%B2%95"
+  - title: "LG전자 요금·보증 안내(해외 직구 TV 제품·패널 1년 무상)"
+    url: "https://www.lge.co.kr/support/rates-warranty-guide"
+  - title: "LG전자 해외 직구 TV 국내 사용 시 차이점"
+    url: "https://www.lge.co.kr/support/solutions-20151091921881"
+  - title: "삼성전자서비스 해외 판매용 TV 국내 AS 기준"
+    url: "https://www.samsungsvc.co.kr/solution/24490"
+  - title: "삼성전자서비스 해외향(직구) 제품 서비스 기준"
+    url: "https://www.samsungsvc.co.kr/solution/1722120"
 ---
 
 ## 해외 직구 TV 구매, 가격 혜택과 AS 현실 사이의 고민
@@ -34,7 +37,7 @@ sources:
 
 | 구분 | LG전자 해외 직구 TV | 삼성전자 해외 직구 TV | 비고 및 주의사항 |
 | :--- | :--- | :--- | :--- |
-| **제품 무상 보증** | 1년 | 1년 | 미국 구매품 기준 기준 적용 |
+| **제품 무상 보증** | 1년 | 1년 | 미국 구매품 기준 적용 |
 | **패널 무상 보증** | 1년 | 1년 | 정책 변경 이후 동일 보증 기간 적용 |
 | **국내 지상파/케이블** | 일부 제약 가능 (자막/음성다중 등) | 일부 제약 가능 | IPTV 셋톱박스 이용 권장 |
 | **전원 공급 규격** | 돼지코 또는 전원 케이블 교체 | 돼지코 또는 전원 케이블 교체 | 프리볼트 여부 사전 확인 필요 |
@@ -77,3 +80,4 @@ LG전자는 해외에서 판매된 TV를 국내에서 수리하고자 하는 소
 - 배송 중 파손 시 보상 절차가 확실히 명시되어 있는가?
 - 벽걸이 설치 시 필요한 VESA 규격 및 설치 공간을 확보했는가?
 - 제조사의 해외 제품 무상 AS 정책(제품 1년, 패널 1년)을 숙지했는가?
+- 리퍼비시(Refurbished) 제품이 아닌 정식 신품인지 확인했는가?
