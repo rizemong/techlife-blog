@@ -98,22 +98,14 @@ const getReadingTime = (body: string | undefined) => {
 
   <section class="post-grid" id="post-grid">
     {
-      posts.map((post, idx) => (
+      otherPosts.map((post, idx) => (
         <article
-          class={`post-item filterable-post ${idx === 0 ? 'is-featured-dup' : ''}`}
+          class="post-item filterable-post"
           data-category={post.data.category}
           data-slug={post.id}
-          data-order={idx}
-          style={idx === 0 ? 'display: none;' : ''}
+          data-order={idx + 1}
         >
-          <div>
-            <div class="crown-badge" aria-label="카테고리 최다 추천 글">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/>
-              </svg>
-              <span>최다 추천</span>
-              <span class="crown-like-count"></span>
-            </div>
+          <div class="post-item-body">
             <div class="meta-row">
               <span class="article-category">{post.data.category}</span>
               <span>·</span>
@@ -186,10 +178,25 @@ const getReadingTime = (body: string | undefined) => {
       });
     }
 
+    function createCrownBadge(likes) {
+      const badge = document.createElement('div');
+      badge.className = 'crown-badge visible';
+      badge.setAttribute('aria-label', '최다 추천 글');
+      badge.innerHTML =
+        '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' +
+          '<path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/>' +
+        '</svg>' +
+        '<span>최다 추천</span>' +
+        '<span class="crown-like-count">(' + likes + ')</span>';
+      return badge;
+    }
+
     function applyVotesAndFilter() {
       const isAll = currentCategory === '전체';
+      const featuredCat = featuredCard ? featuredCard.getAttribute('data-category') : '';
+      const featuredMatches = Boolean(featuredCard && (isAll || featuredCat === currentCategory));
 
-      // 추천 수 반영
+      // 추천 수 반영 및 기존 배지 제거
       items.forEach((item) => {
         const slug = item.getAttribute('data-slug');
         const likes = (votesMap[slug] && votesMap[slug].likes) || 0;
@@ -197,8 +204,8 @@ const getReadingTime = (body: string | undefined) => {
         if (statEl) {
           statEl.textContent = likes > 0 ? `· 추천 ${likes}` : '';
         }
-        const crown = item.querySelector('.crown-badge');
-        if (crown) crown.classList.remove('visible');
+        const existingCrown = item.querySelector('.crown-badge');
+        if (existingCrown) existingCrown.remove();
       });
 
       // 정렬: 전체일 때는 최신순(data-order), 카테고리 선택 시 추천순 -> 최신순
@@ -214,11 +221,6 @@ const getReadingTime = (body: string | undefined) => {
       const matched = [];
       sorted.forEach((item) => {
         gridEl.appendChild(item);
-        const isDup = item.classList.contains('is-featured-dup');
-        if (isAll && isDup) {
-          item.style.display = 'none';
-          return;
-        }
         const cat = item.getAttribute('data-category');
         if (isAll || cat === currentCategory) {
           matched.push(item);
@@ -231,7 +233,7 @@ const getReadingTime = (body: string | undefined) => {
       if (currentPage > totalPages) currentPage = totalPages;
 
       if (featuredCard) {
-        featuredCard.style.display = isAll && currentPage === 1 ? '' : 'none';
+        featuredCard.style.display = featuredMatches && currentPage === 1 ? '' : 'none';
       }
 
       const start = (currentPage - 1) * PAGE_SIZE;
@@ -240,20 +242,21 @@ const getReadingTime = (body: string | undefined) => {
         item.style.display = idx >= start && idx < end ? '' : 'none';
       });
 
-      if (!isAll && matched.length > 0) {
-        const firstVisibleInCat = matched[0];
-        const topSlug = firstVisibleInCat.getAttribute('data-slug');
-        const topLikes = (votesMap[topSlug] && votesMap[topSlug].likes) || 0;
-        if (topLikes > 0) {
-          const crown = firstVisibleInCat.querySelector('.crown-badge');
-          const crownCount = firstVisibleInCat.querySelector('.crown-like-count');
-          if (crown) crown.classList.add('visible');
-          if (crownCount) crownCount.textContent = `(${topLikes})`;
-        }
-      }
+      // '최다 추천' 배지는 추천수 > 0인 상위 선별 글(전체 최대 3개, 카테고리별 최대 1개)에만 동적 표시
+      const maxCrowns = isAll ? 3 : 1;
+      const topLiked = [...matched]
+        .map((item) => ({ item, likes: (votesMap[item.getAttribute('data-slug')]?.likes) || 0 }))
+        .filter((x) => x.likes > 0)
+        .sort((a, b) => b.likes - a.likes)
+        .slice(0, maxCrowns);
+
+      topLiked.forEach(({ item, likes }) => {
+        const bodyEl = item.querySelector('.post-item-body') || item.firstElementChild;
+        if (bodyEl) bodyEl.prepend(createCrownBadge(likes));
+      });
 
       if (countEl) {
-        countEl.textContent = `${isAll ? matched.length + (featuredCard ? 1 : 0) : matched.length} Articles`;
+        countEl.textContent = `${matched.length + (featuredMatches ? 1 : 0)} Articles`;
       }
       renderPagination(totalPages);
     }
