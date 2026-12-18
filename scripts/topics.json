@@ -79,7 +79,9 @@
   {
     "topic": "스마트홈 IoT 플러그·AI 스피커 활용 전기요금 절약 세팅법",
     "category": "스마트홈 · IT",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "smarthome-plug-energy.md",
+    "generatedAt": "2026-12-18"
   },
   {
     "topic": "해외 직구 TV 펠리컨 AS 및 국내 설치 조건 비교",
