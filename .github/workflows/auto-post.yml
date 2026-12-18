@@ -2,8 +2,8 @@ name: Auto Generate Blog Post
 
 on:
   schedule:
-    # kst-config: {"enabled":true,"days":[1,2,3,4,5,6,0],"hour":10,"minute":0}
-    - cron: '7 1 * * *'
+    # kst-config: {"enabled":true,"days":[1,2,3,4,5,6,0],"hour":10,"minute":30}
+    - cron: '37 1 * * *'
   workflow_dispatch:
 
 permissions:
