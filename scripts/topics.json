@@ -143,6 +143,8 @@
   {
     "topic": "인터넷 대칭형 vs 비대칭형 광랜 차이점 확인 방법 및 온라인 게임 핑 테스트",
     "category": "인터넷 · TV",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "symmetric-vs-asymmetric.md",
+    "generatedAt": "2026-12-21"
   }
 ]
