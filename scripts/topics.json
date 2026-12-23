@@ -121,7 +121,9 @@
   {
     "topic": "5G 중간요금제 실효성 분석 및 데이터 사용량별 맞춤 요금제 선택 가이드",
     "category": "통신 · 요금제",
-    "status": "pending"
+    "status": "done",
+    "generatedFile": "5g-intermediate-plan.md",
+    "generatedAt": "2026-12-23"
   },
   {
     "topic": "반려동물 가구를 위한 공기청정기 펫모드 효과 및 털 날림 방지 필터 관리법",
